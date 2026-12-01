@@ -1,4 +1,31 @@
+/* Tira as margens e espaços padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+/* Área do jogo: céu azul e chão verde embaixo */
+.game-board {
+    width: 100%;
+    height: 500px;
+    border-bottom: 20px solid green;
+    position: relative;       /* permite posicionar os itens dentro dela */
+    overflow: hidden;         /* esconde o que sair da tela */
+    background: linear-gradient(#87ceeb, #e0f6ff);
+}
+
+/* Tudo que fica solto dentro da área do jogo */
+.score, .restart, .mario, .pipe, .clouds {
+    position: absolute;
+}
+
+/* Mario e cano ficam no chão */
+.mario, .pipe {
+    bottom: 0;
+}
+
+/* Textos do jogo (pontos e game over) */
 .score, .restart {
     font-family: Arial, sans-serif;
     font-weight: bold;
